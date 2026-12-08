@@ -1,0 +1,16 @@
+out/
+full/
+data/
+organized/
+raw/
+*.mp3
+*.mp4
+*.wav
+catalog_*.md
+favorites.md
+likes.md
+results.jsonl
+progress.json
+__pycache__/
+*.bak*
+.env
